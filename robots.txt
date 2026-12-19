@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adhd-mega-planner.craftplanner.workers.dev/sitemap.xml
